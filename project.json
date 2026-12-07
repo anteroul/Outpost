@@ -1,0 +1,15 @@
+{
+  "format": "messier-project-folder",
+  "version": 1,
+  "name": "Outpost",
+  "startScene": "scenes/Outpost.messier",
+  "build": {
+    "title": "Outpost",
+    "scenes": [
+      {
+        "id": "scenes/Outpost.messier",
+        "enabled": true
+      }
+    ]
+  }
+}

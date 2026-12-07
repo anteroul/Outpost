@@ -1,0 +1,93 @@
+{
+  "format": "messier-prefab",
+  "version": 3,
+  "root": {
+    "id": "n0",
+    "name": "Crate",
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "visible": true,
+    "castShadows": true,
+    "mesh": {
+      "asset": "outpost-kit",
+      "index": 8
+    },
+    "material": {
+      "name": "Crate Wood",
+      "baseColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.8,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "emissiveStrength": 1,
+      "normalScale": 1,
+      "occlusionStrength": 1,
+      "alphaCutoff": 0,
+      "doubleSided": false,
+      "unlit": false,
+      "blend": "opaque",
+      "baseColorTexture": {
+        "asset": "outpost-kit",
+        "index": 0
+      }
+    },
+    "rigidBody": {
+      "type": "dynamic",
+      "shape": "box",
+      "center": [
+        0,
+        0.5,
+        0
+      ],
+      "halfExtents": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "radius": 0.5,
+      "height": 1,
+      "isTrigger": false,
+      "layer": 0,
+      "collidesWith": 65535,
+      "mass": 20,
+      "friction": 0.7,
+      "restitution": 0.1,
+      "linearDamping": 0.05,
+      "angularDamping": 0.1,
+      "useGravity": true,
+      "velocity": [
+        0,
+        0,
+        0
+      ],
+      "angularVelocity": [
+        0,
+        0,
+        0
+      ],
+      "ccd": false
+    }
+  }
+}

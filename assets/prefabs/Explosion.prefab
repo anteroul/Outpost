@@ -1,0 +1,110 @@
+{
+  "format": "messier-prefab",
+  "version": 3,
+  "root": {
+    "id": "n0",
+    "name": "Explosion",
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1.2,
+      1.2,
+      1.2
+    ],
+    "visible": true,
+    "castShadows": false,
+    "mesh": {
+      "primitive": "sphere",
+      "args": [
+        0.5,
+        16,
+        10
+      ]
+    },
+    "material": {
+      "name": "Fireball",
+      "baseColor": [
+        1,
+        0.45,
+        0.1,
+        0.8
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "emissive": [
+        1,
+        0.5,
+        0.15
+      ],
+      "emissiveStrength": 4,
+      "normalScale": 1,
+      "occlusionStrength": 1,
+      "alphaCutoff": 0,
+      "doubleSided": false,
+      "unlit": true,
+      "blend": "additive"
+    },
+    "light": {
+      "type": "point",
+      "color": [
+        1,
+        0.55,
+        0.2
+      ],
+      "intensity": 40,
+      "range": 12,
+      "innerAngle": 20,
+      "outerAngle": 30,
+      "castShadows": false
+    },
+    "audioSource": {
+      "volume": 0.9,
+      "pitch": 1,
+      "loop": false,
+      "playOnStart": false,
+      "spatial": true,
+      "minDistance": 4,
+      "maxDistance": 60,
+      "clip": {
+        "sfx": [
+          4,
+          1800,
+          -1.6,
+          0,
+          0.12,
+          0.75,
+          0.7,
+          0,
+          0,
+          0.5,
+          0,
+          1,
+          0,
+          0,
+          2600,
+          0.8,
+          1
+        ]
+      }
+    },
+    "behaviours": [
+      {
+        "script": "Fx",
+        "enabled": true,
+        "overrides": {
+          "life": 0.6,
+          "grow": 1.6
+        }
+      }
+    ]
+  }
+}

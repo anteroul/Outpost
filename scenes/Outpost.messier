@@ -1,0 +1,3254 @@
+{
+  "format": "messier-scene",
+  "version": 3,
+  "settings": {
+    "ambientColor": [
+      0.55,
+      0.62,
+      0.75
+    ],
+    "ambientIntensity": 0.25,
+    "background": [
+      0.06,
+      0.062,
+      0.065
+    ],
+    "exposure": 1,
+    "shadowDistance": 50,
+    "shadowCascades": 3,
+    "sky": {
+      "mode": "gradient",
+      "top": [
+        0.05,
+        0.08,
+        0.2
+      ],
+      "horizon": [
+        0.8,
+        0.4,
+        0.2
+      ],
+      "ground": [
+        0.06,
+        0.05,
+        0.05
+      ],
+      "sunSize": 2,
+      "sunGlow": 0.6,
+      "intensity": 1,
+      "rotation": 0,
+      "lighting": 0.5
+    },
+    "post": {
+      "antialiasing": "msaa",
+      "bloom": 0.35,
+      "bloomThreshold": 1,
+      "bloomScatter": 0.7
+    },
+    "physics": {
+      "gravity": [
+        0,
+        -9.81,
+        0
+      ],
+      "iterations": 4
+    }
+  },
+  "objects": [
+    {
+      "name": "Sun",
+      "position": [
+        0,
+        20,
+        0
+      ],
+      "rotation": [
+        -0.16921104545633775,
+        -0.34125287642974295,
+        -0.06259523935546513,
+        0.9224944078063735
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "visible": true,
+      "castShadows": true,
+      "light": {
+        "type": "directional",
+        "color": [
+          1,
+          0.7,
+          0.45
+        ],
+        "intensity": 2.4,
+        "range": 12,
+        "innerAngle": 20,
+        "outerAngle": 30,
+        "castShadows": true
+      }
+    },
+    {
+      "name": "Floor",
+      "position": [
+        0,
+        -0.5,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        44,
+        1,
+        44
+      ],
+      "visible": true,
+      "castShadows": true,
+      "mesh": {
+        "primitive": "cube",
+        "args": [
+          1
+        ]
+      },
+      "material": {
+        "name": "Asphalt",
+        "baseColor": [
+          0.11,
+          0.11,
+          0.12,
+          1
+        ],
+        "metallic": 0,
+        "roughness": 0.95,
+        "emissive": [
+          0,
+          0,
+          0
+        ],
+        "emissiveStrength": 1,
+        "normalScale": 1,
+        "occlusionStrength": 1,
+        "alphaCutoff": 0,
+        "doubleSided": false,
+        "unlit": false,
+        "blend": "opaque"
+      },
+      "rigidBody": {
+        "type": "static",
+        "shape": "box",
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "halfExtents": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "radius": 0.5,
+        "height": 1,
+        "isTrigger": false,
+        "layer": 0,
+        "collidesWith": 65535,
+        "mass": 1,
+        "friction": 0.5,
+        "restitution": 0.1,
+        "linearDamping": 0.05,
+        "angularDamping": 0.1,
+        "useGravity": true,
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "angularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "ccd": false
+      }
+    },
+    {
+      "name": "Walls",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "visible": true,
+      "castShadows": true,
+      "children": [
+        {
+          "prefab": "prefab-wall",
+          "name": "Wall",
+          "position": [
+            -18,
+            0,
+            -20
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-wall",
+          "name": "Wall",
+          "position": [
+            -18,
+            0,
+            20
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-wall",
+          "name": "Wall",
+          "position": [
+            -20,
+            0,
+            -18
+          ],
+          "rotation": [
+            0,
+            0.7071067811865475,
+            0,
+            0.7071067811865476
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-wall",
+          "name": "Wall",
+          "position": [
+            20,
+            0,
+            -18
+          ],
+          "rotation": [
+            0,
+            0.7071067811865475,
+            0,
+            0.7071067811865476
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-wall",
+          "name": "Wall",
+          "position": [
+            -14,
+            0,
+            -20
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-wall",
+          "name": "Wall",
+          "position": [
+            -14,
+            0,
+            20
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-wall",
+          "name": "Wall",
+          "position": [
+            -20,
+            0,
+            -14
+          ],
+          "rotation": [
+            0,
+            0.7071067811865475,
+            0,
+            0.7071067811865476
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-wall",
+          "name": "Wall",
+          "position": [
+            20,
+            0,
+            -14
+          ],
+          "rotation": [
+            0,
+            0.7071067811865475,
+            0,
+            0.7071067811865476
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-wall",
+          "name": "Wall",
+          "position": [
+            -10,
+            0,
+            -20
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-wall",
+          "name": "Wall",
+          "position": [
+            -10,
+            0,
+            20
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-wall",
+          "name": "Wall",
+          "position": [
+            -20,
+            0,
+            -10
+          ],
+          "rotation": [
+            0,
+            0.7071067811865475,
+            0,
+            0.7071067811865476
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-wall",
+          "name": "Wall",
+          "position": [
+            20,
+            0,
+            -10
+          ],
+          "rotation": [
+            0,
+            0.7071067811865475,
+            0,
+            0.7071067811865476
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-wall",
+          "name": "Wall",
+          "position": [
+            -6,
+            0,
+            -20
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-wall",
+          "name": "Wall",
+          "position": [
+            -6,
+            0,
+            20
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-wall",
+          "name": "Wall",
+          "position": [
+            -20,
+            0,
+            -6
+          ],
+          "rotation": [
+            0,
+            0.7071067811865475,
+            0,
+            0.7071067811865476
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-wall",
+          "name": "Wall",
+          "position": [
+            20,
+            0,
+            -6
+          ],
+          "rotation": [
+            0,
+            0.7071067811865475,
+            0,
+            0.7071067811865476
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-wall",
+          "name": "Wall",
+          "position": [
+            -2,
+            0,
+            -20
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-wall",
+          "name": "Wall",
+          "position": [
+            -2,
+            0,
+            20
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-wall",
+          "name": "Wall",
+          "position": [
+            -20,
+            0,
+            -2
+          ],
+          "rotation": [
+            0,
+            0.7071067811865475,
+            0,
+            0.7071067811865476
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-wall",
+          "name": "Wall",
+          "position": [
+            20,
+            0,
+            -2
+          ],
+          "rotation": [
+            0,
+            0.7071067811865475,
+            0,
+            0.7071067811865476
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-wall",
+          "name": "Wall",
+          "position": [
+            2,
+            0,
+            -20
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-wall",
+          "name": "Wall",
+          "position": [
+            2,
+            0,
+            20
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-wall",
+          "name": "Wall",
+          "position": [
+            -20,
+            0,
+            2
+          ],
+          "rotation": [
+            0,
+            0.7071067811865475,
+            0,
+            0.7071067811865476
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-wall",
+          "name": "Wall",
+          "position": [
+            20,
+            0,
+            2
+          ],
+          "rotation": [
+            0,
+            0.7071067811865475,
+            0,
+            0.7071067811865476
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-wall",
+          "name": "Wall",
+          "position": [
+            6,
+            0,
+            -20
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-wall",
+          "name": "Wall",
+          "position": [
+            6,
+            0,
+            20
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-wall",
+          "name": "Wall",
+          "position": [
+            -20,
+            0,
+            6
+          ],
+          "rotation": [
+            0,
+            0.7071067811865475,
+            0,
+            0.7071067811865476
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-wall",
+          "name": "Wall",
+          "position": [
+            20,
+            0,
+            6
+          ],
+          "rotation": [
+            0,
+            0.7071067811865475,
+            0,
+            0.7071067811865476
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-wall",
+          "name": "Wall",
+          "position": [
+            10,
+            0,
+            -20
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-wall",
+          "name": "Wall",
+          "position": [
+            10,
+            0,
+            20
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-wall",
+          "name": "Wall",
+          "position": [
+            -20,
+            0,
+            10
+          ],
+          "rotation": [
+            0,
+            0.7071067811865475,
+            0,
+            0.7071067811865476
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-wall",
+          "name": "Wall",
+          "position": [
+            20,
+            0,
+            10
+          ],
+          "rotation": [
+            0,
+            0.7071067811865475,
+            0,
+            0.7071067811865476
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-wall",
+          "name": "Wall",
+          "position": [
+            14,
+            0,
+            -20
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-wall",
+          "name": "Wall",
+          "position": [
+            14,
+            0,
+            20
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-wall",
+          "name": "Wall",
+          "position": [
+            -20,
+            0,
+            14
+          ],
+          "rotation": [
+            0,
+            0.7071067811865475,
+            0,
+            0.7071067811865476
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-wall",
+          "name": "Wall",
+          "position": [
+            20,
+            0,
+            14
+          ],
+          "rotation": [
+            0,
+            0.7071067811865475,
+            0,
+            0.7071067811865476
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-wall",
+          "name": "Wall",
+          "position": [
+            18,
+            0,
+            -20
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-wall",
+          "name": "Wall",
+          "position": [
+            18,
+            0,
+            20
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-wall",
+          "name": "Wall",
+          "position": [
+            -20,
+            0,
+            18
+          ],
+          "rotation": [
+            0,
+            0.7071067811865475,
+            0,
+            0.7071067811865476
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-wall",
+          "name": "Wall",
+          "position": [
+            20,
+            0,
+            18
+          ],
+          "rotation": [
+            0,
+            0.7071067811865475,
+            0,
+            0.7071067811865476
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Cover",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "visible": true,
+      "castShadows": true,
+      "children": [
+        {
+          "prefab": "prefab-wall",
+          "name": "Wall",
+          "position": [
+            -7,
+            0,
+            -4
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-wall",
+          "name": "Wall",
+          "position": [
+            7,
+            0,
+            3
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-wall",
+          "name": "Wall",
+          "position": [
+            0,
+            0,
+            -11
+          ],
+          "rotation": [
+            0,
+            0.7071067811865475,
+            0,
+            0.7071067811865476
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-wall",
+          "name": "Wall",
+          "position": [
+            -12,
+            0,
+            7
+          ],
+          "rotation": [
+            0,
+            0.7071067811865475,
+            0,
+            0.7071067811865476
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-wall",
+          "name": "Wall",
+          "position": [
+            12,
+            0,
+            -8
+          ],
+          "rotation": [
+            0,
+            0.7071067811865475,
+            0,
+            0.7071067811865476
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-wall",
+          "name": "Wall",
+          "position": [
+            0,
+            0,
+            6
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-wall",
+          "name": "Wall",
+          "position": [
+            -4,
+            0,
+            -15
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-wall",
+          "name": "Wall",
+          "position": [
+            4,
+            0,
+            14
+          ],
+          "rotation": [
+            0,
+            0.7071067811865475,
+            0,
+            0.7071067811865476
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Crates",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "visible": true,
+      "castShadows": true,
+      "children": [
+        {
+          "prefab": "prefab-crate",
+          "name": "Crate",
+          "position": [
+            -9,
+            0,
+            -2
+          ],
+          "rotation": [
+            0,
+            -0.13052619222005157,
+            0,
+            0.9914448613738104
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-crate",
+          "name": "Crate",
+          "position": [
+            -7.9,
+            0,
+            -1.8212337322730885
+          ],
+          "rotation": [
+            0,
+            -0.043619387365336,
+            0,
+            0.9990482215818578
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-crate",
+          "name": "Crate",
+          "position": [
+            -8.5,
+            1,
+            -2
+          ],
+          "rotation": [
+            0,
+            -0.1993679344171972,
+            0,
+            0.9799247046208296
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-crate",
+          "name": "Crate",
+          "position": [
+            9.5,
+            0,
+            5
+          ],
+          "rotation": [
+            0,
+            -0.052335956242943835,
+            0,
+            0.9986295347545738
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-crate",
+          "name": "Crate",
+          "position": [
+            10.6,
+            0,
+            5.018060580285322
+          ],
+          "rotation": [
+            0,
+            0.03489949670250097,
+            0,
+            0.9993908270190958
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-crate",
+          "name": "Crate",
+          "position": [
+            -2,
+            0,
+            8
+          ],
+          "rotation": [
+            0,
+            0.09584575252022398,
+            0,
+            0.9953961983671789
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-crate",
+          "name": "Crate",
+          "position": [
+            -0.8999999999999999,
+            0,
+            8.163420419733432
+          ],
+          "rotation": [
+            0,
+            0.18223552549214747,
+            0,
+            0.9832549075639546
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-crate",
+          "name": "Crate",
+          "position": [
+            -1.5,
+            1,
+            8
+          ],
+          "rotation": [
+            0,
+            0.026176948307873153,
+            0,
+            0.9996573249755573
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-crate",
+          "name": "Crate",
+          "position": [
+            3,
+            0,
+            -9
+          ],
+          "rotation": [
+            0,
+            0.008726535498373935,
+            0,
+            0.9999619230641713
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-crate",
+          "name": "Crate",
+          "position": [
+            4.1,
+            0,
+            -8.81299524587858
+          ],
+          "rotation": [
+            0,
+            0.09584575252022398,
+            0,
+            0.9953961983671789
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-crate",
+          "name": "Crate",
+          "position": [
+            -14,
+            0,
+            -12
+          ],
+          "rotation": [
+            0,
+            -0.008726535498373935,
+            0,
+            0.9999619230641713
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-crate",
+          "name": "Crate",
+          "position": [
+            -12.9,
+            0,
+            -11.887351257994167
+          ],
+          "rotation": [
+            0,
+            0.07845909572784494,
+            0,
+            0.996917333733128
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-crate",
+          "name": "Crate",
+          "position": [
+            -13.5,
+            1,
+            -12
+          ],
+          "rotation": [
+            0,
+            -0.07845909572784494,
+            0,
+            0.996917333733128
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-crate",
+          "name": "Crate",
+          "position": [
+            14,
+            0,
+            12
+          ],
+          "rotation": [
+            0,
+            -0.0697564737441253,
+            0,
+            0.9975640502598242
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-crate",
+          "name": "Crate",
+          "position": [
+            15.1,
+            0,
+            12.28543203704565
+          ],
+          "rotation": [
+            0,
+            0.01745240643728351,
+            0,
+            0.9998476951563913
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-crate",
+          "name": "Crate",
+          "position": [
+            10,
+            0,
+            -14
+          ],
+          "rotation": [
+            0,
+            -0.09584575252022398,
+            0,
+            0.9953961983671789
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-crate",
+          "name": "Crate",
+          "position": [
+            11.1,
+            0,
+            -13.847882713794599
+          ],
+          "rotation": [
+            0,
+            -0.008726535498373935,
+            0,
+            0.9999619230641713
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-crate",
+          "name": "Crate",
+          "position": [
+            10.5,
+            1,
+            -14
+          ],
+          "rotation": [
+            0,
+            -0.16504760586067765,
+            0,
+            0.9862856015372314
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-crate",
+          "name": "Crate",
+          "position": [
+            -11,
+            0,
+            13
+          ],
+          "rotation": [
+            0,
+            0.026176948307873153,
+            0,
+            0.9996573249755573
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-crate",
+          "name": "Crate",
+          "position": [
+            -9.9,
+            0,
+            13.330680850642436
+          ],
+          "rotation": [
+            0,
+            0.11320321376790672,
+            0,
+            0.9935718556765875
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Barrels",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "visible": true,
+      "castShadows": true,
+      "children": [
+        {
+          "prefab": "prefab-barrel",
+          "name": "Barrel",
+          "position": [
+            -6,
+            0,
+            -2
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-barrel",
+          "name": "Barrel",
+          "position": [
+            8.5,
+            0,
+            1.2
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-barrel",
+          "name": "Barrel",
+          "position": [
+            1.6,
+            0,
+            7.6
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-barrel",
+          "name": "Barrel",
+          "position": [
+            -1.5,
+            0,
+            -9.6
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-barrel",
+          "name": "Barrel",
+          "position": [
+            13,
+            0,
+            -6
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-barrel",
+          "name": "Barrel",
+          "position": [
+            -13,
+            0,
+            5
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-barrel",
+          "name": "Barrel",
+          "position": [
+            6,
+            0,
+            -15.5
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-barrel",
+          "name": "Barrel",
+          "position": [
+            -4,
+            0,
+            15
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Pickups",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "visible": true,
+      "castShadows": true,
+      "children": [
+        {
+          "prefab": "prefab-medkit",
+          "name": "Medkit",
+          "position": [
+            -16,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-medkit",
+          "name": "Medkit",
+          "position": [
+            16,
+            0,
+            2
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-medkit",
+          "name": "Medkit",
+          "position": [
+            0,
+            0,
+            -17
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-ammo-box",
+          "name": "Ammo Box",
+          "position": [
+            -2,
+            0,
+            2
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-ammo-box",
+          "name": "Ammo Box",
+          "position": [
+            15,
+            0,
+            16
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-ammo-box",
+          "name": "Ammo Box",
+          "position": [
+            -16,
+            0,
+            -16
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Drone Pads",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "visible": true,
+      "castShadows": true,
+      "children": [
+        {
+          "prefab": "prefab-drone-pad",
+          "name": "Drone Pad 1",
+          "position": [
+            -15,
+            0,
+            -15
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-drone-pad",
+          "name": "Drone Pad 2",
+          "position": [
+            15,
+            0,
+            -15
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-drone-pad",
+          "name": "Drone Pad 3",
+          "position": [
+            -15,
+            0,
+            1
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-drone-pad",
+          "name": "Drone Pad 4",
+          "position": [
+            15,
+            0,
+            -1
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Drones",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "visible": true,
+      "castShadows": true,
+      "children": [
+        {
+          "prefab": "prefab-drone",
+          "name": "Drone 1",
+          "position": [
+            -15,
+            0.6,
+            -15
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-drone",
+          "name": "Drone 2",
+          "position": [
+            15,
+            0.6,
+            -15
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "prefab": "prefab-drone",
+          "name": "Drone 3",
+          "position": [
+            -15,
+            0.6,
+            1
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "prefab": "prefab-player",
+      "name": "Player",
+      "position": [
+        0,
+        0,
+        17
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "Game",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "visible": true,
+      "castShadows": true,
+      "behaviours": [
+        {
+          "script": "Outpost",
+          "enabled": true,
+          "overrides": {}
+        }
+      ]
+    },
+    {
+      "name": "HUD",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "visible": true,
+      "castShadows": true,
+      "children": [
+        {
+          "name": "Damage Flash",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "visible": true,
+          "castShadows": true,
+          "shape2d": {
+            "space": "screen",
+            "anchor": "center",
+            "order": -2,
+            "shape": "rectangle",
+            "width": 8000,
+            "height": 8000,
+            "cornerRadius": 0,
+            "sides": 6,
+            "closed": true,
+            "filled": true,
+            "fillColor": [
+              0.75,
+              0.02,
+              0.02,
+              0
+            ],
+            "strokeWidth": 0,
+            "strokeColor": [
+              0,
+              0,
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "name": "Backdrop",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "visible": true,
+          "castShadows": true,
+          "shape2d": {
+            "space": "screen",
+            "anchor": "center",
+            "order": -1,
+            "shape": "rectangle",
+            "width": 8000,
+            "height": 8000,
+            "cornerRadius": 0,
+            "sides": 6,
+            "closed": true,
+            "filled": true,
+            "fillColor": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "strokeWidth": 0,
+            "strokeColor": [
+              0,
+              0,
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "name": "Crosshair",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "visible": true,
+          "castShadows": true,
+          "children": [
+            {
+              "name": "Tick",
+              "position": [
+                -11,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "visible": true,
+              "castShadows": true,
+              "shape2d": {
+                "space": "screen",
+                "anchor": "center",
+                "order": 0,
+                "shape": "rectangle",
+                "width": 10,
+                "height": 2,
+                "cornerRadius": 0,
+                "sides": 6,
+                "closed": true,
+                "filled": true,
+                "fillColor": [
+                  1,
+                  1,
+                  1,
+                  0.85
+                ],
+                "strokeWidth": 0,
+                "strokeColor": [
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              }
+            },
+            {
+              "name": "Tick",
+              "position": [
+                11,
+                0,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "visible": true,
+              "castShadows": true,
+              "shape2d": {
+                "space": "screen",
+                "anchor": "center",
+                "order": 0,
+                "shape": "rectangle",
+                "width": 10,
+                "height": 2,
+                "cornerRadius": 0,
+                "sides": 6,
+                "closed": true,
+                "filled": true,
+                "fillColor": [
+                  1,
+                  1,
+                  1,
+                  0.85
+                ],
+                "strokeWidth": 0,
+                "strokeColor": [
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              }
+            },
+            {
+              "name": "Tick",
+              "position": [
+                0,
+                11,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "visible": true,
+              "castShadows": true,
+              "shape2d": {
+                "space": "screen",
+                "anchor": "center",
+                "order": 0,
+                "shape": "rectangle",
+                "width": 2,
+                "height": 10,
+                "cornerRadius": 0,
+                "sides": 6,
+                "closed": true,
+                "filled": true,
+                "fillColor": [
+                  1,
+                  1,
+                  1,
+                  0.85
+                ],
+                "strokeWidth": 0,
+                "strokeColor": [
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              }
+            },
+            {
+              "name": "Tick",
+              "position": [
+                0,
+                -11,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                0,
+                1
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "visible": true,
+              "castShadows": true,
+              "shape2d": {
+                "space": "screen",
+                "anchor": "center",
+                "order": 0,
+                "shape": "rectangle",
+                "width": 2,
+                "height": 10,
+                "cornerRadius": 0,
+                "sides": 6,
+                "closed": true,
+                "filled": true,
+                "fillColor": [
+                  1,
+                  1,
+                  1,
+                  0.85
+                ],
+                "strokeWidth": 0,
+                "strokeColor": [
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Health",
+          "position": [
+            28,
+            24,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "visible": true,
+          "castShadows": true,
+          "text2d": {
+            "space": "screen",
+            "anchor": "bottom-left",
+            "order": 0,
+            "text": "+ 100",
+            "fontSize": 34,
+            "fontFamily": "sans-serif",
+            "bold": true,
+            "color": [
+              0.85,
+              1,
+              0.9,
+              1
+            ],
+            "align": "left",
+            "verticalAlign": "bottom",
+            "lineHeight": 1.2,
+            "maxWidth": 0,
+            "outlineWidth": 2,
+            "outlineColor": [
+              0,
+              0,
+              0,
+              0.7
+            ]
+          }
+        },
+        {
+          "name": "Ammo",
+          "position": [
+            -28,
+            24,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "visible": true,
+          "castShadows": true,
+          "text2d": {
+            "space": "screen",
+            "anchor": "bottom-right",
+            "order": 0,
+            "text": "30 / 90",
+            "fontSize": 34,
+            "fontFamily": "sans-serif",
+            "bold": true,
+            "color": [
+              1,
+              0.9,
+              0.7,
+              1
+            ],
+            "align": "right",
+            "verticalAlign": "bottom",
+            "lineHeight": 1.2,
+            "maxWidth": 0,
+            "outlineWidth": 2,
+            "outlineColor": [
+              0,
+              0,
+              0,
+              0.7
+            ]
+          }
+        },
+        {
+          "name": "Wave",
+          "position": [
+            24,
+            -18,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "visible": true,
+          "castShadows": true,
+          "text2d": {
+            "space": "screen",
+            "anchor": "top-left",
+            "order": 0,
+            "text": "Wave 1 / 3",
+            "fontSize": 22,
+            "fontFamily": "sans-serif",
+            "bold": true,
+            "color": [
+              1,
+              0.85,
+              0.5,
+              1
+            ],
+            "align": "left",
+            "verticalAlign": "top",
+            "lineHeight": 1.2,
+            "maxWidth": 0,
+            "outlineWidth": 2,
+            "outlineColor": [
+              0,
+              0,
+              0,
+              0.7
+            ]
+          }
+        },
+        {
+          "name": "Title",
+          "position": [
+            0,
+            110,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "visible": true,
+          "castShadows": true,
+          "text2d": {
+            "space": "screen",
+            "anchor": "center",
+            "order": 0,
+            "text": "",
+            "fontSize": 58,
+            "fontFamily": "sans-serif",
+            "bold": true,
+            "color": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "align": "center",
+            "verticalAlign": "middle",
+            "lineHeight": 1.2,
+            "maxWidth": 0,
+            "outlineWidth": 4,
+            "outlineColor": [
+              0,
+              0,
+              0,
+              0.8
+            ]
+          }
+        },
+        {
+          "name": "Subtitle",
+          "position": [
+            0,
+            50,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "visible": true,
+          "castShadows": true,
+          "text2d": {
+            "space": "screen",
+            "anchor": "center",
+            "order": 0,
+            "text": "",
+            "fontSize": 22,
+            "fontFamily": "sans-serif",
+            "bold": false,
+            "color": [
+              1,
+              1,
+              1,
+              0.95
+            ],
+            "align": "center",
+            "verticalAlign": "top",
+            "lineHeight": 1.4,
+            "maxWidth": 0,
+            "outlineWidth": 3,
+            "outlineColor": [
+              0,
+              0,
+              0,
+              0.7
+            ]
+          }
+        },
+        {
+          "name": "Controls",
+          "position": [
+            0,
+            12,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "visible": true,
+          "castShadows": true,
+          "text2d": {
+            "space": "screen",
+            "anchor": "bottom",
+            "order": 0,
+            "text": "Mouse: aim   Left click: fire   R: reload   WASD: move   Shift: sprint   Space: jump   Esc: free the mouse",
+            "fontSize": 14,
+            "fontFamily": "sans-serif",
+            "bold": false,
+            "color": [
+              1,
+              1,
+              1,
+              0.75
+            ],
+            "align": "center",
+            "verticalAlign": "bottom",
+            "lineHeight": 1.2,
+            "maxWidth": 0,
+            "outlineWidth": 2,
+            "outlineColor": [
+              0,
+              0,
+              0,
+              0.7
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Sounds",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "visible": true,
+      "castShadows": true,
+      "children": [
+        {
+          "name": "Shot Sound",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "visible": true,
+          "castShadows": true,
+          "audioSource": {
+            "volume": 0.3,
+            "pitch": 1.6,
+            "loop": false,
+            "playOnStart": false,
+            "spatial": false,
+            "minDistance": 2,
+            "maxDistance": 40,
+            "clip": {
+              "sfx": [
+                1,
+                1500,
+                -5,
+                0,
+                0.05,
+                0.16,
+                0,
+                0,
+                0,
+                0.5,
+                0,
+                1,
+                0,
+                0,
+                7000,
+                0.3,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "name": "Empty Sound",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "visible": true,
+          "castShadows": true,
+          "audioSource": {
+            "volume": 0.5,
+            "pitch": 0.6,
+            "loop": false,
+            "playOnStart": false,
+            "spatial": false,
+            "minDistance": 2,
+            "maxDistance": 40,
+            "clip": {
+              "sfx": [
+                0,
+                880,
+                0,
+                0,
+                0.035,
+                0.07,
+                0,
+                0,
+                0,
+                0.5,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0.25,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "name": "Reload Sound",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "visible": true,
+          "castShadows": true,
+          "audioSource": {
+            "volume": 0.5,
+            "pitch": 0.7,
+            "loop": false,
+            "playOnStart": false,
+            "spatial": false,
+            "minDistance": 2,
+            "maxDistance": 40,
+            "clip": {
+              "sfx": [
+                2,
+                660,
+                0,
+                0,
+                0.05,
+                0.14,
+                0,
+                0,
+                0,
+                0.5,
+                0,
+                1.5,
+                0.05,
+                0,
+                0,
+                0.45,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "name": "Hit Sound",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "visible": true,
+          "castShadows": true,
+          "audioSource": {
+            "volume": 0.35,
+            "pitch": 1.4,
+            "loop": false,
+            "playOnStart": false,
+            "spatial": false,
+            "minDistance": 2,
+            "maxDistance": 40,
+            "clip": {
+              "sfx": [
+                4,
+                2400,
+                -3.5,
+                0,
+                0.02,
+                0.14,
+                0.4,
+                0,
+                0,
+                0.5,
+                0,
+                1,
+                0,
+                0,
+                5000,
+                0.6,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "name": "Hurt Sound",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "visible": true,
+          "castShadows": true,
+          "audioSource": {
+            "volume": 0.8,
+            "pitch": 1,
+            "loop": false,
+            "playOnStart": false,
+            "spatial": false,
+            "minDistance": 2,
+            "maxDistance": 40,
+            "clip": {
+              "sfx": [
+                2,
+                160,
+                -2.5,
+                0,
+                0.04,
+                0.3,
+                0.8,
+                0,
+                0,
+                0.5,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0.9,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "name": "Pickup Sound",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "visible": true,
+          "castShadows": true,
+          "audioSource": {
+            "volume": 0.6,
+            "pitch": 1.2,
+            "loop": false,
+            "playOnStart": false,
+            "spatial": false,
+            "minDistance": 2,
+            "maxDistance": 40,
+            "clip": {
+              "sfx": [
+                0,
+                330,
+                1.6,
+                0,
+                0.18,
+                0.3,
+                0,
+                0.05,
+                14,
+                0.4,
+                0,
+                1,
+                0,
+                0.11,
+                0,
+                0.28,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "name": "Clear Sound",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "visible": true,
+          "castShadows": true,
+          "audioSource": {
+            "volume": 0.7,
+            "pitch": 1,
+            "loop": false,
+            "playOnStart": false,
+            "spatial": false,
+            "minDistance": 2,
+            "maxDistance": 40,
+            "clip": {
+              "sfx": [
+                0,
+                988,
+                0,
+                0,
+                0.05,
+                0.28,
+                0.5,
+                0,
+                0,
+                0.5,
+                0,
+                1.335,
+                0.07,
+                0,
+                0,
+                0.35,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "name": "Win Sound",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "visible": true,
+          "castShadows": true,
+          "audioSource": {
+            "volume": 0.8,
+            "pitch": 0.8,
+            "loop": false,
+            "playOnStart": false,
+            "spatial": false,
+            "minDistance": 2,
+            "maxDistance": 40,
+            "clip": {
+              "sfx": [
+                0,
+                330,
+                1.6,
+                0,
+                0.18,
+                0.3,
+                0,
+                0.05,
+                14,
+                0.4,
+                0,
+                1,
+                0,
+                0.11,
+                0,
+                0.28,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "name": "Lose Sound",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "visible": true,
+          "castShadows": true,
+          "audioSource": {
+            "volume": 0.8,
+            "pitch": 0.6,
+            "loop": false,
+            "playOnStart": false,
+            "spatial": false,
+            "minDistance": 2,
+            "maxDistance": 40,
+            "clip": {
+              "sfx": [
+                4,
+                1800,
+                -1.6,
+                0,
+                0.12,
+                0.75,
+                0.7,
+                0,
+                0,
+                0.5,
+                0,
+                1,
+                0,
+                0,
+                2600,
+                0.8,
+                1
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

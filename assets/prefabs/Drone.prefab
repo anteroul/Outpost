@@ -1,0 +1,390 @@
+{
+  "format": "messier-prefab",
+  "version": 3,
+  "root": {
+    "id": "n0",
+    "name": "Drone",
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "visible": true,
+    "castShadows": true,
+    "rigidBody": {
+      "type": "kinematic",
+      "shape": "sphere",
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "halfExtents": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "radius": 0.55,
+      "height": 2,
+      "isTrigger": false,
+      "layer": 0,
+      "collidesWith": 65535,
+      "mass": 1,
+      "friction": 0.5,
+      "restitution": 0.1,
+      "linearDamping": 0.05,
+      "angularDamping": 0.1,
+      "useGravity": true,
+      "velocity": [
+        0,
+        0,
+        0
+      ],
+      "angularVelocity": [
+        0,
+        0,
+        0
+      ],
+      "ccd": false
+    },
+    "behaviours": [
+      {
+        "script": "Drone",
+        "enabled": true,
+        "overrides": {}
+      }
+    ],
+    "children": [
+      {
+        "id": "n1",
+        "name": "Drone Shell",
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ],
+        "visible": true,
+        "castShadows": true,
+        "mesh": {
+          "asset": "outpost-kit",
+          "index": 3
+        },
+        "material": {
+          "name": "Drone Shell",
+          "baseColor": [
+            0.75,
+            0.77,
+            0.8,
+            1
+          ],
+          "metallic": 0.8,
+          "roughness": 0.3,
+          "emissive": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "normalScale": 1,
+          "occlusionStrength": 1,
+          "alphaCutoff": 0,
+          "doubleSided": false,
+          "unlit": false,
+          "blend": "opaque"
+        }
+      },
+      {
+        "id": "n2",
+        "name": "Drone Eye",
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ],
+        "visible": true,
+        "castShadows": true,
+        "mesh": {
+          "asset": "outpost-kit",
+          "index": 4
+        },
+        "material": {
+          "name": "Drone Eye",
+          "baseColor": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "metallic": 0,
+          "roughness": 1,
+          "emissive": [
+            1,
+            0.12,
+            0.05
+          ],
+          "emissiveStrength": 4,
+          "normalScale": 1,
+          "occlusionStrength": 1,
+          "alphaCutoff": 0,
+          "doubleSided": false,
+          "unlit": false,
+          "blend": "opaque"
+        }
+      },
+      {
+        "id": "n3",
+        "name": "Drone Gun",
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ],
+        "visible": true,
+        "castShadows": true,
+        "mesh": {
+          "asset": "outpost-kit",
+          "index": 5
+        },
+        "material": {
+          "name": "Gunmetal",
+          "baseColor": [
+            0.06,
+            0.065,
+            0.07,
+            1
+          ],
+          "metallic": 1,
+          "roughness": 0.35,
+          "emissive": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "normalScale": 1,
+          "occlusionStrength": 1,
+          "alphaCutoff": 0,
+          "doubleSided": false,
+          "unlit": false,
+          "blend": "opaque"
+        }
+      },
+      {
+        "id": "n4",
+        "name": "Drone Rotor L",
+        "position": [
+          -0.65,
+          0.08,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ],
+        "visible": true,
+        "castShadows": true,
+        "mesh": {
+          "asset": "outpost-kit",
+          "index": 6
+        },
+        "material": {
+          "name": "Rotor",
+          "baseColor": [
+            0.1,
+            0.1,
+            0.11,
+            1
+          ],
+          "metallic": 0.4,
+          "roughness": 0.5,
+          "emissive": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "normalScale": 1,
+          "occlusionStrength": 1,
+          "alphaCutoff": 0,
+          "doubleSided": false,
+          "unlit": false,
+          "blend": "opaque"
+        }
+      },
+      {
+        "id": "n5",
+        "name": "Drone Rotor R",
+        "position": [
+          0.65,
+          0.08,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ],
+        "visible": true,
+        "castShadows": true,
+        "mesh": {
+          "asset": "outpost-kit",
+          "index": 7
+        },
+        "material": {
+          "name": "Rotor",
+          "baseColor": [
+            0.1,
+            0.1,
+            0.11,
+            1
+          ],
+          "metallic": 0.4,
+          "roughness": 0.5,
+          "emissive": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "normalScale": 1,
+          "occlusionStrength": 1,
+          "alphaCutoff": 0,
+          "doubleSided": false,
+          "unlit": false,
+          "blend": "opaque"
+        }
+      },
+      {
+        "id": "n6",
+        "name": "Drone Muzzle",
+        "position": [
+          0,
+          -0.26,
+          -0.48
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ],
+        "visible": true,
+        "castShadows": true
+      },
+      {
+        "id": "n7",
+        "name": "Drone Shot",
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ],
+        "visible": true,
+        "castShadows": true,
+        "audioSource": {
+          "volume": 0.5,
+          "pitch": 0.6,
+          "loop": false,
+          "playOnStart": false,
+          "spatial": true,
+          "minDistance": 3,
+          "maxDistance": 40,
+          "clip": {
+            "sfx": [
+              1,
+              1500,
+              -5,
+              0,
+              0.05,
+              0.16,
+              0,
+              0,
+              0,
+              0.5,
+              0,
+              1,
+              0,
+              0,
+              7000,
+              0.3,
+              1
+            ]
+          }
+        }
+      }
+    ]
+  }
+}

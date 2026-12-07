@@ -1,0 +1,50 @@
+{
+  "format": "messier-prefab",
+  "version": 3,
+  "root": {
+    "prefab": "prefab-drone",
+    "id": "n0",
+    "name": "Heavy Drone",
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1.4,
+      1.4,
+      1.4
+    ],
+    "overrides": {
+      "n0": {
+        "behaviours": [
+          {
+            "script": "Drone",
+            "enabled": true,
+            "overrides": {
+              "health": 180,
+              "speed": 2.6,
+              "fireRate": 0.55,
+              "boltDamage": 18,
+              "distance": 12
+            }
+          }
+        ]
+      },
+      "n1": {
+        "material.baseColor": [
+          0.35,
+          0.08,
+          0.06,
+          1
+        ]
+      }
+    }
+  }
+}

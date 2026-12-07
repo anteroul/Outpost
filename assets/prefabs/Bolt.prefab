@@ -1,0 +1,64 @@
+{
+  "format": "messier-prefab",
+  "version": 3,
+  "root": {
+    "id": "n0",
+    "name": "Bolt",
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      0.12,
+      0.12,
+      0.55
+    ],
+    "visible": true,
+    "castShadows": false,
+    "mesh": {
+      "primitive": "sphere",
+      "args": [
+        0.5,
+        16,
+        10
+      ]
+    },
+    "material": {
+      "name": "Bolt",
+      "baseColor": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "emissive": [
+        1,
+        0.25,
+        0.05
+      ],
+      "emissiveStrength": 6,
+      "normalScale": 1,
+      "occlusionStrength": 1,
+      "alphaCutoff": 0,
+      "doubleSided": false,
+      "unlit": true,
+      "blend": "opaque"
+    },
+    "behaviours": [
+      {
+        "script": "Bolt",
+        "enabled": true,
+        "overrides": {}
+      }
+    ]
+  }
+}

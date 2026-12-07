@@ -1,0 +1,195 @@
+{
+  "format": "messier-prefab",
+  "version": 3,
+  "root": {
+    "id": "n0",
+    "name": "Ammo Box",
+    "position": [
+      0,
+      0,
+      0
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "visible": true,
+    "castShadows": true,
+    "rigidBody": {
+      "type": "static",
+      "shape": "box",
+      "center": [
+        0,
+        0.5,
+        0
+      ],
+      "halfExtents": [
+        0.6,
+        0.6,
+        0.6
+      ],
+      "radius": 0.5,
+      "height": 2,
+      "isTrigger": true,
+      "layer": 0,
+      "collidesWith": 65535,
+      "mass": 1,
+      "friction": 0.5,
+      "restitution": 0.1,
+      "linearDamping": 0.05,
+      "angularDamping": 0.1,
+      "useGravity": true,
+      "velocity": [
+        0,
+        0,
+        0
+      ],
+      "angularVelocity": [
+        0,
+        0,
+        0
+      ],
+      "ccd": false
+    },
+    "behaviours": [
+      {
+        "script": "Pickup",
+        "enabled": true,
+        "overrides": {
+          "ammo": 60
+        }
+      }
+    ],
+    "children": [
+      {
+        "id": "n1",
+        "name": "Spinner",
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ],
+        "visible": true,
+        "castShadows": true,
+        "children": [
+          {
+            "id": "n2",
+            "name": "Ammo Case",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "visible": true,
+            "castShadows": true,
+            "mesh": {
+              "asset": "outpost-kit",
+              "index": 14
+            },
+            "material": {
+              "name": "Ammo Olive",
+              "baseColor": [
+                0.2,
+                0.24,
+                0.12,
+                1
+              ],
+              "metallic": 0.2,
+              "roughness": 0.6,
+              "emissive": [
+                0,
+                0,
+                0
+              ],
+              "emissiveStrength": 1,
+              "normalScale": 1,
+              "occlusionStrength": 1,
+              "alphaCutoff": 0,
+              "doubleSided": false,
+              "unlit": false,
+              "blend": "opaque"
+            }
+          },
+          {
+            "id": "n3",
+            "name": "Ammo Rounds",
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "visible": true,
+            "castShadows": true,
+            "mesh": {
+              "asset": "outpost-kit",
+              "index": 15
+            },
+            "material": {
+              "name": "Brass",
+              "baseColor": [
+                1,
+                0.7,
+                0.3,
+                1
+              ],
+              "metallic": 1,
+              "roughness": 0.3,
+              "emissive": [
+                0,
+                0,
+                0
+              ],
+              "emissiveStrength": 1,
+              "normalScale": 1,
+              "occlusionStrength": 1,
+              "alphaCutoff": 0,
+              "doubleSided": false,
+              "unlit": false,
+              "blend": "opaque"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
